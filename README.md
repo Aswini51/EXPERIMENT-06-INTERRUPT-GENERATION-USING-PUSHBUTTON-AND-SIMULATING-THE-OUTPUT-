@@ -1,5 +1,8 @@
 # EXPERIMENT-06-INTERRUPT-GENERATION-USING-PUSHBUTTON-AND-SIMULATING-THE-OUTPUT
 
+## NAME : G ASWINI
+## REGISTER NUMBER : 212224040037
+
 ### Aim:
 To Interface a push button and generate an interrupt , simulate it using an led and simuate it on  proteus 
 
@@ -314,15 +317,15 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 ### OFF:
 
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/ee52fed2-80ff-40ac-9320-71adaf57b176" />
+<img width="1359" height="871" alt="image" src="https://github.com/user-attachments/assets/9fa9979c-613e-48f4-846a-0c3ed46769ac" />
 
 ### ON:
 
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/07223d1b-281e-4148-a53b-68db09912b60" />
+<img width="1356" height="865" alt="image" src="https://github.com/user-attachments/assets/48fedf4e-1dee-4ad1-a2db-9ceb8bcf134f" />
 
 ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
- 
- <img width="892" height="828" alt="image" src="https://github.com/user-attachments/assets/4e84485b-928c-4d8e-b555-2cf96e9c4687" />
+
+ <img width="936" height="664" alt="image" src="https://github.com/user-attachments/assets/f8bf0392-b1ff-4921-85ae-a253bc826706" />
 
 ## Result :
 Interfacing a push button and interrupt genrateion is simulated using proteus 
